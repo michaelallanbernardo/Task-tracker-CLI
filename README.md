@@ -29,6 +29,10 @@ node task-tracker.js mark-done 1
 node task-tracker.js mark-in-progress 1
 ```
 
+## Project URL
+
+Project repository: https://roadmap.sh/projects/task-tracker
+
 ## Storage
 
 Tasks are stored in `tasks.json` in the project folder.
