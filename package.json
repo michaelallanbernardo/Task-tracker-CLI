@@ -1,0 +1,9 @@
+{
+  "name": "task-tracker-cli",
+  "version": "1.0.0",
+  "description": "A beginner-friendly CLI task tracker built with Node.js",
+  "private": true,
+  "scripts": {
+    "start": "node task-tracker.js"
+  }
+}
